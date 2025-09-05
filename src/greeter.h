@@ -1,0 +1,10 @@
+#pragma once
+#include <string>
+
+class Greeter {
+public:
+    Greeter(const std::string& name);
+    void say_hello();
+private:
+    std::string name_;
+};
